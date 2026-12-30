@@ -1,6 +1,7 @@
 {
   "name": "bsky-achievements",
   "type": "module",
+  "packageManager": "yarn@4.19.0",
   "devEngines": {
     "packageManager": {
       "name": "yarn",
