@@ -15,11 +15,10 @@
     "#/*": "./src/*.ts"
   },
   "scripts": {
-    "build": "nitro build",
-    "dev": "nitro dev",
+    "build": "vite build",
+    "dev": "vite dev",
     "generate-key": "node scripts/generate-key.ts",
-    "preview": "nitro preview",
-    "start": "nitro serve"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@atproto/crypto": "^0.5.9",
@@ -36,12 +35,13 @@
     "@atproto/lex": "^0.8.5",
     "@clack/prompts": "^1.9.0",
     "@nubjs/nub": "^0.11.6",
+    "@varlock/vite-integration": "^1.5.7",
     "orval": "^8.55.0",
     "prettier": "3.10.3",
     "prettier-plugin-organize-imports": "4.3.0",
     "prettier-plugin-pkg": "0.22.1",
     "prettier-plugin-sh": "0.20.2",
-    "rolldown": "^1.5.1",
-    "typescript": "~7.1.2"
+    "typescript": "~7.1.2",
+    "vite": "^8.4.6"
   }
 }
