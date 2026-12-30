@@ -1,0 +1,32 @@
+[tool_alias]
+yarn = "aqua:yarnpkg/berry"
+
+[deps.yarn]
+auto = true
+
+[deps.lex]
+auto = true
+depends = ["yarn"]
+sources = ["lexicons.json"]
+outputs = ["lexicons/", "src/lexicons.gen/"]
+run = "yarn lex install && yarn lex build --index-file --out 'src/lexicons.gen/' --pretty --import-ext '.ts' --clear"
+description = "Generate Lexicon types"
+
+[deps.varlock]
+auto = true
+depends = ["yarn"]
+sources = [".env.schema"]
+outputs = ["src/varlock.gen.d.ts"]
+run = "yarn varlock codegen"
+description = "Generate Varlock client from config"
+
+[deps.orval]
+auto = true
+depends = ["yarn"]
+sources = ["orval.config.ts"]
+outputs = ["src/orval.gen/"]
+run = "yarn orval"
+description = "Generate API client from OpenAPI spec"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node", "yarn"]

@@ -1,0 +1,47 @@
+{
+  "name": "bsky-achievements",
+  "type": "module",
+  "devEngines": {
+    "packageManager": {
+      "name": "yarn",
+      "version": "4.19.0"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "26.x"
+    }
+  },
+  "imports": {
+    "#/*": "./src/*.ts"
+  },
+  "scripts": {
+    "build": "nitro build",
+    "dev": "nitro dev",
+    "generate-key": "node scripts/generate-key.ts",
+    "preview": "nitro preview",
+    "start": "nitro serve"
+  },
+  "dependencies": {
+    "@atproto/crypto": "^0.5.9",
+    "@atproto/lex-password-session": "^0.4.2",
+    "@atproto/lex-server": "^0.4.0",
+    "@sindresorhus/slugify": "^4.0.1",
+    "@std/assert": "jsr:^1.0.19",
+    "nitro": "^3.0.26122300",
+    "p-memoize": "^9.0.0",
+    "unstorage": "^2.0.0-beta.0",
+    "varlock": "^1.26.0"
+  },
+  "devDependencies": {
+    "@atproto/lex": "^0.8.5",
+    "@clack/prompts": "^1.9.0",
+    "@nubjs/nub": "^0.11.6",
+    "orval": "^8.55.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-organize-imports": "4.3.0",
+    "prettier-plugin-pkg": "0.22.1",
+    "prettier-plugin-sh": "0.20.2",
+    "rolldown": "^1.5.1",
+    "typescript": "~7.1.2"
+  }
+}
