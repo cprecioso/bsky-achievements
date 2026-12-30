@@ -1,0 +1,6 @@
+allowBuilds:
+  "@nubjs/nub": true
+  esbuild: true
+permissions:
+  varlock:
+    skills: false

@@ -1,32 +1,29 @@
-[tool_alias]
-yarn = "aqua:yarnpkg/berry"
-
-[deps.yarn]
+[deps.pnpm]
 auto = true
 
 [deps.lex]
 auto = true
-depends = ["yarn"]
+depends = ["pnpm"]
 sources = ["lexicons.json"]
 outputs = ["lexicons/", "src/lexicons.gen/"]
-run = "yarn lex install && yarn lex build --index-file --out 'src/lexicons.gen/' --pretty --import-ext '.ts' --clear"
+run = "pnpm exec lex install && pnpm exec lex build --index-file --out 'src/lexicons.gen/' --pretty --import-ext '.ts' --clear"
 description = "Generate Lexicon types"
 
 [deps.varlock]
 auto = true
-depends = ["yarn"]
+depends = ["pnpm"]
 sources = [".env.schema"]
 outputs = ["src/varlock.gen.d.ts"]
-run = "yarn varlock codegen"
+run = "pnpm exec varlock codegen"
 description = "Generate Varlock client from config"
 
 [deps.orval]
 auto = true
-depends = ["yarn"]
+depends = ["pnpm"]
 sources = ["orval.config.ts"]
 outputs = ["src/orval.gen/"]
-run = "yarn orval"
+run = "pnpm exec orval"
 description = "Generate API client from OpenAPI spec"
 
 [settings]
-idiomatic_version_file_enable_tools = ["node", "yarn"]
+idiomatic_version_file_enable_tools = ["node", "pnpm"]
