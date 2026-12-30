@@ -1,3 +1,5 @@
+monorepo_root = true
+
 [deps.pnpm]
 auto = true
 
@@ -26,4 +28,5 @@ run = "pnpm exec orval"
 description = "Generate API client from OpenAPI spec"
 
 [settings]
+task.auto_infer = ["node"]
 idiomatic_version_file_enable_tools = ["node", "pnpm"]
