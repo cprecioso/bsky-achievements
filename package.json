@@ -34,7 +34,6 @@
   "devDependencies": {
     "@atproto/lex": "^0.8.5",
     "@clack/prompts": "^1.9.0",
-    "@nubjs/nub": "^0.11.6",
     "@varlock/vite-integration": "^1.5.7",
     "orval": "^8.55.0",
     "prettier": "3.10.3",
