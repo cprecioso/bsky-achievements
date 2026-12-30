@@ -1,4 +1,0 @@
-{
-  "$schema": "https://nubjs.com/schema/latest.json",
-  "envFile": "varlock",
-}
