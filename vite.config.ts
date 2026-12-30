@@ -3,5 +3,5 @@ import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  plugins: [varlockVitePlugin(), nitro()],
+  plugins: [varlockVitePlugin({ ssrInjectMode: "auto-load" }), nitro()],
 });
